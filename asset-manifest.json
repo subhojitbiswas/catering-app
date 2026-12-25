@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/catering-app/static/css/main.072f6965.css",
+    "main.js": "/catering-app/static/js/main.fb9c76e2.js",
+    "static/js/453.f0a1b37e.chunk.js": "/catering-app/static/js/453.f0a1b37e.chunk.js",
+    "index.html": "/catering-app/index.html",
+    "main.072f6965.css.map": "/catering-app/static/css/main.072f6965.css.map",
+    "main.fb9c76e2.js.map": "/catering-app/static/js/main.fb9c76e2.js.map",
+    "453.f0a1b37e.chunk.js.map": "/catering-app/static/js/453.f0a1b37e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.072f6965.css",
+    "static/js/main.fb9c76e2.js"
+  ]
+}
